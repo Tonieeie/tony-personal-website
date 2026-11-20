@@ -8,7 +8,6 @@ fs.mkdirSync(OUT_DIR, { recursive: true });
 
 const SITES = [
   { key: 'ausdroid',        url: 'https://www.ausdroid.org/' },
-  { key: 'vsspartner',      url: 'https://www.vsspartner.com/' },
   { key: 'brandpulsemedia', url: 'https://brandpulsemedia.co/' },
   { key: 'periplerv',       url: 'https://www.periplerv.com.au/' },
 ];

@@ -23,7 +23,6 @@ const jsonLd = JSON.stringify({
   "familyName": "Teng",
   "jobTitle": "Developer",
   "description": DESC,
-  "worksFor": { "@type": "Organization", "name": "VSSPartner" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Melbourne" },
   "url": CANONICAL,
   "image": OG_IMAGE,
