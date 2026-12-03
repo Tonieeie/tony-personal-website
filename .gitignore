@@ -5,3 +5,6 @@ node_modules/
 # Raw captures — regeneratable via take-screenshots.js. We keep only the
 # compressed JPEGs that actually get embedded into the bundle.
 screenshots/*.png
+
+# Personal records (transcripts etc.) stay local: never committed, never deployed.
+private/

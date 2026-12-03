@@ -1,7 +1,7 @@
 # tonyteng.dev
 
 Personal website of **Bingsen (Tony) Teng** — Master of Computer Science
-student at the University of Melbourne, working on cybersecurity, AI systems
+graduate of the University of Melbourne, working on cybersecurity, AI systems
 and product engineering.
 
 **Live:** https://tonyteng.dev
